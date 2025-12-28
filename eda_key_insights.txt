@@ -1,0 +1,29 @@
+================================================================================
+AMAZON ELECTRONICS SALES - EDA KEY INSIGHTS
+================================================================================
+
+KEY FINDINGS:
+----------------------------------------
+1. Sales Distribution: Mean=1294, Median=200, Skewness=10.72
+2. Coupon Impact: -42.4% sales difference
+3. Sponsored Impact: +1474.4% sales difference
+4. Buy Box Impact: +250.3% sales difference
+5. Best Seller Impact: +344.8% sales difference
+6. Best Seller Ratings: 4.52 vs 4.42
+7. Price Correlation: -0.092
+8. Discount Correlation: 0.045
+9. Rating Correlation: 0.152
+10. Top Category: Power & Batteries (avg: 9397)
+11. Best Seller Rate: 5.3% of products
+
+----------------------------------------
+MODELING NOTES:
+----------------------------------------
+• total_reviews EXCLUDED (target leakage)
+• Sales skewness: 10.72
+• Top predictors: is_best_seller, buy_box_availability, product_rating
+
+================================================================================
+Analysis Date: December 2025
+Total Products: 32,164
+================================================================================
